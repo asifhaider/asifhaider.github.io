@@ -10,7 +10,7 @@ updates:
   - date: "Feb 2026"
     text: "Excited to receive <a href=\"https://conf.researchr.org/track/icse-2026/icse-2026-smew---student-mentoring-workshop\">NSF SMeW@ICSE</a> and <a href=\"https://conf.researchr.org/attending/icse-2026/travel-support#sigsoft-caps-travel-support-for-icse-2026\">ACM SIGSOFT CAPS</a> travel grants to attend <a href=\"https://conf.researchr.org/home/icse-2026/\">ICSE'26</a> at Rio De Janeiro, Brazil!"
   - date: "Jan 2026"
-    text: "Short paper got accepted at <a href=\"https://2026.msrconf.org/\">MSR'26</a>! <a href=\"https://arxiv.org/abs/2601.19287\">[arXiv]</a>"
+    text: "Short paper got accepted at <a href=\"https://2026.msrconf.org/\">MSR'26</a>! <a href=\"https://dl.acm.org/doi/10.1145/3793302.3793566\">[ACM DL]</a>"
   - date: "Sep 2025"
     text: "Started my PhD journey at UC Irvine as a Graduate Teaching Assistant and Doctoral Researcher in Software Engineering!"
   - date: "Sep 2024"
@@ -50,7 +50,7 @@ Check my [Google Scholar](https://scholar.google.com/citations?user=hpOBwYYAAAAJ
 - **[Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills](https://arxiv.org/abs/2611.29822)**<br>
   Syed Fatiul Huq, **Md. Asif Haider**, Abu Jafar Saifullah, Thomas Zimmermann, Sam Malek | **arXiv, 2026**
 
-- **[Understanding Dominant Themes in Reviewing Agentic AI-authored Code](https://arxiv.org/abs/2601.19287)**<br>
+- **[Understanding Dominant Themes in Reviewing Agentic AI-authored Code](https://dl.acm.org/doi/10.1145/3793302.3793566)**<br>
   **Md. Asif Haider**, Thomas Zimmermann | **MSR 2026**
 
 - **[Leveraging Complementary Attention Maps in Vision Transformers for OCT Image Analysis](https://ieeexplore.ieee.org/abstract/document/11084435)**<br>

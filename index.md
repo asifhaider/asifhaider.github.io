@@ -47,6 +47,9 @@ When I'm not doing research, I love to travel around and see the world. I also d
 
 Check my [Google Scholar](https://scholar.google.com/citations?user=hpOBwYYAAAAJ&hl=en) page for the updated list.
 
+- **[Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills](https://arxiv.org/abs/2611.29822)**<br>
+  Syed Fatiul Huq, **Md. Asif Haider**, Abu Jafar Saifullah, Thomas Zimmermann, Sam Malek | **arXiv, 2026**
+
 - **[Understanding Dominant Themes in Reviewing Agentic AI-authored Code](https://arxiv.org/abs/2601.19287)**<br>
   **Md. Asif Haider**, Thomas Zimmermann | **MSR 2026**
 
